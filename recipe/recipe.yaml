@@ -28,7 +28,7 @@ requirements:
   run:
     - typing_extensions
     - python >=${{ python_min }},<4.0
-    - pyyaml >=6.0.3
+    - pyyaml >=6.0.4
     - jsonpatch
     - networkx <4,>=2.4
     - sympy >=1.14.0
