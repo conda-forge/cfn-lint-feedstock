@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cfn-lint
-  version: "1.62.0"
+  version: "1.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: a64ce12a6cad8ede37b2a9c72bc4728a256e62065e5f943137357acfa8669a76
+  sha256: 1c49f688e1a890eaf85059abbe0ed06250a7271179e5d1a0a4c7aff654bf795f
 
 build:
   number: 0
